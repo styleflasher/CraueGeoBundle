@@ -1,5 +1,5 @@
 {
-  "name": "durimjusaj/geo-bundle",
+  "name": "craue/geo-bundle",
   "type": "symfony-bundle",
   "description": "Doctrine functions for calculating geographical distances in your Symfony project.",
   "keywords": [
